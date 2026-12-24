@@ -1,0 +1,362 @@
+{
+ "numericas": [
+  "precio_total",
+  "flete_total",
+  "flete_relativo",
+  "n_items",
+  "n_vendedores",
+  "n_cuotas",
+  "peso_kg",
+  "volumen_l",
+  "n_fotos",
+  "largo_descripcion",
+  "distancia_km",
+  "entregado",
+  "dias_prometidos",
+  "dias_transcurridos",
+  "dias_vs_promesa",
+  "dias_despacho",
+  "despacho_tarde",
+  "tasa_vendedor",
+  "n_resenas_vendedor"
+ ],
+ "categoricas": [
+  "categoria",
+  "tipo_pago",
+  "estado_cliente",
+  "estado_vendedor"
+ ],
+ "niveles": {
+  "categoria": [
+   "agro_industry_and_commerce",
+   "air_conditioning",
+   "art",
+   "arts_and_craftmanship",
+   "audio",
+   "auto",
+   "baby",
+   "bed_bath_table",
+   "books_general_interest",
+   "books_imported",
+   "books_technical",
+   "cds_dvds_musicals",
+   "christmas_supplies",
+   "cine_photo",
+   "computers",
+   "computers_accessories",
+   "consoles_games",
+   "construction_tools_construction",
+   "construction_tools_lights",
+   "construction_tools_safety",
+   "cool_stuff",
+   "costruction_tools_garden",
+   "costruction_tools_tools",
+   "diapers_and_hygiene",
+   "drinks",
+   "dvds_blu_ray",
+   "electronics",
+   "fashio_female_clothing",
+   "fashion_bags_accessories",
+   "fashion_childrens_clothes",
+   "fashion_male_clothing",
+   "fashion_shoes",
+   "fashion_sport",
+   "fashion_underwear_beach",
+   "fixed_telephony",
+   "flowers",
+   "food",
+   "food_drink",
+   "furniture_bedroom",
+   "furniture_decor",
+   "furniture_living_room",
+   "furniture_mattress_and_upholstery",
+   "garden_tools",
+   "health_beauty",
+   "home_appliances",
+   "home_appliances_2",
+   "home_comfort_2",
+   "home_confort",
+   "home_construction",
+   "housewares",
+   "industry_commerce_and_business",
+   "kitchen_dining_laundry_garden_furniture",
+   "la_cuisine",
+   "luggage_accessories",
+   "market_place",
+   "music",
+   "musical_instruments",
+   "office_furniture",
+   "party_supplies",
+   "pc_gamer",
+   "perfumery",
+   "pet_shop",
+   "security_and_services",
+   "signaling_and_security",
+   "sin_categoria",
+   "small_appliances",
+   "small_appliances_home_oven_and_coffee",
+   "sports_leisure",
+   "stationery",
+   "tablets_printing_image",
+   "telephony",
+   "toys",
+   "watches_gifts"
+  ],
+  "tipo_pago": [
+   "boleto",
+   "credit_card",
+   "debit_card",
+   "sin_dato",
+   "voucher"
+  ],
+  "estado_cliente": [
+   "AC",
+   "AL",
+   "AM",
+   "AP",
+   "BA",
+   "CE",
+   "DF",
+   "ES",
+   "GO",
+   "MA",
+   "MG",
+   "MS",
+   "MT",
+   "PA",
+   "PB",
+   "PE",
+   "PI",
+   "PR",
+   "RJ",
+   "RN",
+   "RO",
+   "RR",
+   "RS",
+   "SC",
+   "SE",
+   "SP",
+   "TO"
+  ],
+  "estado_vendedor": [
+   "AC",
+   "AM",
+   "BA",
+   "CE",
+   "DF",
+   "ES",
+   "GO",
+   "MA",
+   "MG",
+   "MS",
+   "MT",
+   "PA",
+   "PB",
+   "PE",
+   "PI",
+   "PR",
+   "RJ",
+   "RN",
+   "RO",
+   "RS",
+   "SC",
+   "SE",
+   "SP"
+  ]
+ },
+ "sesgadas": [
+  "precio_total",
+  "flete_total",
+  "peso_kg",
+  "volumen_l",
+  "largo_descripcion",
+  "distancia_km",
+  "n_resenas_vendedor",
+  "n_items"
+ ],
+ "centradas": [
+  "dias_vs_promesa",
+  "dias_transcurridos",
+  "dias_prometidos",
+  "dias_despacho"
+ ],
+ "capas": [
+  "densa_1",
+  "densa_2",
+  "salida"
+ ],
+ "umbral": {
+  "Regresión logística": 0.23948262861067748,
+  "LightGBM": 0.21998487060447847,
+  "Red neuronal": 0.24076853692531586
+ },
+ "etiquetas": {
+  "precio_total": "Precio total",
+  "flete_total": "Valor del flete",
+  "flete_relativo": "Peso del flete en el total",
+  "n_items": "Número de artículos",
+  "n_vendedores": "Número de vendedores",
+  "n_cuotas": "Cuotas",
+  "peso_kg": "Peso",
+  "volumen_l": "Volumen",
+  "n_fotos": "Fotos del producto",
+  "largo_descripcion": "Largo de la descripción",
+  "distancia_km": "Distancia vendedor-cliente",
+  "entregado": "¿Ya fue entregado?",
+  "dias_prometidos": "Días prometidos",
+  "dias_transcurridos": "Días desde la compra",
+  "dias_vs_promesa": "Días frente a la promesa",
+  "dias_despacho": "Días hasta el despacho",
+  "despacho_tarde": "Despacho tardío",
+  "tasa_vendedor": "Historial del vendedor",
+  "n_resenas_vendedor": "Reseñas del vendedor",
+  "categoria": "Categoría",
+  "tipo_pago": "Medio de pago",
+  "estado_cliente": "Estado del cliente",
+  "estado_vendedor": "Estado del vendedor"
+ },
+ "p0": 0.15253723588500173,
+ "tasa_prueba": 0.11038289065194895,
+ "k": 20,
+ "matrices": {
+  "Regresión logística": [
+   [
+    11766,
+    1129
+   ],
+   [
+    905,
+    695
+   ]
+  ],
+  "LightGBM": [
+   [
+    12114,
+    781
+   ],
+   [
+    916,
+    684
+   ]
+  ],
+  "Red neuronal": [
+   [
+    12151,
+    744
+   ],
+   [
+    923,
+    677
+   ]
+  ]
+ },
+ "n": {
+  "total": 97909,
+  "entrenamiento": 69288,
+  "validacion": 14126,
+  "prueba": 14495
+ },
+ "medianas": {
+  "precio_total": 85.0,
+  "flete_total": 16.75,
+  "flete_relativo": 0.18270471819876666,
+  "n_items": 1.0,
+  "n_vendedores": 1.0,
+  "n_cuotas": 2.0,
+  "peso_kg": 0.8,
+  "volumen_l": 7.74,
+  "n_fotos": 2.0,
+  "largo_descripcion": 594.0,
+  "distancia_km": 442.6280898344968,
+  "entregado": 1.0,
+  "dias_prometidos": 23.57516203703704,
+  "dias_transcurridos": 11.402291666666667,
+  "dias_vs_promesa": -12.0,
+  "dias_despacho": 2.458697916666667,
+  "despacho_tarde": 0.0,
+  "tasa_vendedor": 0.1330991870250005,
+  "n_resenas_vendedor": 51.0
+ },
+ "metricas": {
+  "Regresión logística": {
+   "ROC-AUC": 0.7348536739046142,
+   "PR-AUC": 0.3924543062520485,
+   "Precisión": 0.38103070175438597,
+   "Recall": 0.434375,
+   "F1": 0.40595794392523366,
+   "Exactitud": 0.8596757502587099,
+   "Brier": 0.0828033265876819,
+   "Captura top 10 %": 0.40625,
+   "Captura top 20 %": 0.515,
+   "Umbral": 0.23948262861067748
+  },
+  "LightGBM": {
+   "ROC-AUC": 0.7532422450562234,
+   "PR-AUC": 0.4412104309392412,
+   "Precisión": 0.4668941979522184,
+   "Recall": 0.4275,
+   "F1": 0.4463295269168026,
+   "Exactitud": 0.8829251466022766,
+   "Brier": 0.07820454957797933,
+   "Captura top 10 %": 0.42625,
+   "Captura top 20 %": 0.54625,
+   "Umbral": 0.21998487060447847
+  },
+  "Red neuronal": {
+   "ROC-AUC": 0.7499007367196587,
+   "PR-AUC": 0.43479661780851586,
+   "Precisión": 0.47642505277973257,
+   "Recall": 0.423125,
+   "F1": 0.4481959616021185,
+   "Exactitud": 0.8849948258020007,
+   "Brier": 0.07875494658946991,
+   "Captura top 10 %": 0.425625,
+   "Captura top 20 %": 0.53875,
+   "Umbral": 0.24076853692531586
+  }
+ },
+ "ic": {
+  "Regresión logística": {
+   "ROC-AUC": "0.735 [0.719, 0.750]",
+   "PR-AUC": "0.392 [0.366, 0.418]"
+  },
+  "LightGBM": {
+   "ROC-AUC": "0.753 [0.737, 0.767]",
+   "PR-AUC": "0.441 [0.415, 0.469]"
+  },
+  "Red neuronal": {
+   "ROC-AUC": "0.750 [0.735, 0.764]",
+   "PR-AUC": "0.435 [0.409, 0.461]"
+  }
+ },
+ "importancia": {
+  "dias_vs_promesa": 0.040104580263668144,
+  "n_items": 0.027152743311361062,
+  "tasa_vendedor": 0.019913983132997304,
+  "categoria": 0.010643941450174532,
+  "dias_transcurridos": 0.010247915858860045,
+  "entregado": 0.0097034461031408,
+  "volumen_l": 0.003999272974021006,
+  "n_vendedores": 0.003315698914307874,
+  "dias_despacho": 0.0022932386583947918,
+  "largo_descripcion": 0.0011055447848003163,
+  "n_resenas_vendedor": 0.0009863755331524394,
+  "dias_prometidos": 0.0003845288871656471,
+  "n_cuotas": 0.000267681271810849,
+  "estado_cliente": 0.0001691498642885536,
+  "precio_total": 0.00015251066304773354,
+  "flete_relativo": 0.00010413435440097541,
+  "flete_total": 9.159073284219499e-05,
+  "despacho_tarde": 8.23817371074842e-05,
+  "distancia_km": 5.0862737495216415e-05,
+  "tipo_pago": 2.7263474214844764e-05,
+  "peso_kg": -5.699883675824857e-06,
+  "n_fotos": -3.2973051570373003e-05,
+  "estado_vendedor": -0.0007194794493989409
+ },
+ "params": {
+  "Regresión logística": "C=0.01",
+  "LightGBM": "{'num_leaves': 15, 'min_child_samples': 50, 'learning_rate': 0.03, 'reg_lambda': 1.0}, árboles=247",
+  "Red neuronal": "{'capas': (64, 32), 'dropout': 0.2, 'lr': 0.001}"
+ }
+}
